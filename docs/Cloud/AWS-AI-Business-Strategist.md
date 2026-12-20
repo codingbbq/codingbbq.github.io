@@ -2817,4 +2817,298 @@ That is correct. Bedrock Guardrails can be configured to automatically detect an
 
 ---
 
+### Q.144. A company wants to build a GenAI application on a foundation model, without training a model itself. Which AWS service?
+
+- A. Amazon SageMaker AI
+- B. Amazon Bedrock
+- C. AWS Marketplace
+- D. AWS Cost Explorer
+
+**B**
+Amazon Bedrock - Gives access to foundation models from several providers, plus knowledge bases, guardrails and agents.
+
+---
+
+### Q.145 A team wants to train its own model on its own data, deploy it and monitor it over time. Which AWS service?
+
+- A. Amazon Quick
+- B. Amazon Bedrock
+- C. Amazon SageMaker AI
+- D. AWS Pricing Calculator
+
+**C** 
+Amazon SageMaker AI covers the full custom ML, lifecycle, prepare data, train, deploy, monitor.
+
+
+---
+
+
+### Q.146. Employees need an AI assistant that answers questions from the company’s own documents and dashboards, ready in days, with no model work. Which AWS service?
+
+- A. Amazon Quick
+- B. Amazon SageMaker AI
+- C. AWS Glue
+- D. AWS Marketplace
+
+**A**
+Amazon Quick - is an AI-powered assistant connected to the company's data: chat, dashboard, research, workflows
+
+
+---
+
+### Q.147. A GenAI assistant must answer from the current policy documents, without changing the model. Which Amazon Bedrock capability?
+
+- A. Guardrails
+- B. Knowledge Bases (RAG)
+- C. Agents
+- D. Model Customization (fine-tuning)
+
+**B**
+Knowledge Bases (RAG) - Ground the answer in your own documents at answer time.
+
+
+---
+
+
+### Q.148. Three teams each report “we are using AI”. One runs a rule-based script, one an ML model, one a GenAI assistant. Why should the strategist tell them apart?
+
+- A. Becasue only the GenAI assistant counts as real AI
+- B. Because each has a different cost and risk profile, so budget and governance differ
+- C. Because rule-based scripts are always the wrong choice
+- D. Because MR models never need monitoring
+
+**B** 
+Because each has a different cost and risk profile, so budget and governance differ.
+A script is built once with little risk, an ML model costs per prediction and can drift, a GenAI assistant costs per token and can hallucinate. 
+
+
+---
+
+
+### Q.149. Which statement about AI, Machine Learning (ML) and Generative AI (GenAI) is correct?
+
+- A. GenAI is separate from ML, so ML fundamentals do not apply to it.
+- B. Every AI system is a GenAI system
+- C. Every GenAI system is an ML system: it needs training data, runs inference and can drift
+- D. ML is a subset of GenAI
+
+**C**
+
+
+---
+
+
+### Q.150. A system “generates a ranked list” of the leads most likely to buy. What kind of system is it?
+
+- A. Generative AI, because it generates something
+- C. Machine Learning, because its output is a ranking
+- C. A rule-based script
+- D. An AI agent
+
+**B**
+A number, a label or a ranking is an ML output. GenAI creates new content such as text, images or code.
+
+
+---
+
+
+### Q.151. A model is retrained once a quarter. Its usage doubles this year. Which cost grows with usage?
+
+- A. The training cost
+- B. The inference cost, paid every time the model is used
+- C. The cost of the algorithm
+- D. No cost changes
+
+**B** 
+The inference cost, paid every time the model is used. Inference runs on every request, so its cost follows usage.
+
+
+---
+
+
+### Q.152. A demand forecast is accurate for existing products and unreliable for a brand-new product category. What is the right remedy?
+
+- A. Run more inference on the new category
+- B. Switch to another algorithm on the same data
+- C. Accept that the forecast cannot be fixed
+- D. Add data that covers the new case, then retrain
+
+**D**
+
+
+---
+
+
+### Q.153. A company has 1 million PDF contracts and 10 years of transaction records. Which match of use case to data is correct?
+
+- A. Churn score on the PDF contracts
+- B. A document assistant on the transaction records
+- C. A churn score on the transaction records, a document assistant on the PDF contracts
+- D. Either data set works for either use case if there is enough of it
+
+**C**
+Structured data suits scoring and forecasting; unstructured documents suit an assitant.
+
+
+---
+
+
+### Q.154. “The same customer appears under several IDs.” Which data quality dimension is affected?
+
+- A. Completeness
+- B. Consistency
+- C. Currency
+- D. Representativeness
+
+**B**
+One entity with serveral represenatation is a consistency problem.
+
+
+---
+
+
+### Q. 155. You want independent evidence that a vendor manages its AI responsibly. What counts?
+
+- A. The vendor's "Responsible AI" web page
+- B. An ISO 27001 or SOC 2 certification
+- C. A certificate against ISO/IEC 42001
+- D. The vendor's use of ISO/IEC 23053 terminology
+
+**C**
+ISO/IEC 42001 is the AI management system standard, an independent certification against it is what counts
+
+
+---
+
+
+### Q. 156. Refunds under $20 are always approved, according to a policy table. What should handle them?
+
+- A. A rule
+- B. An ML Model
+- C. A GenAI assistant
+- D. An AI agent
+
+**A**
+
+
+---
+
+
+### Q. 157. Which requirement justifies an AI agent rather than an assistant, a dashboard or a predictive model?
+
+- A. Users want answers in natural language
+- B. The answers must be grounded in company documents
+- C. The system must act on its own across several steps, without a person at each step
+- D. The solution is built on a foundation model
+
+**C**
+The system must act on its own across several steps, without a person at each step. Only an agent and takes actions by itself, for example processing a refund end to end.
+
+
+---
+
+
+### Q. 158. Six months after launch, a fraud model still returns confident outputs with no errors, but far fewer of them are right. What is happening, and what would have caught it?
+
+- A. A capacity problem; a larger context window
+- B. Drift; monitoring against a baseline, with a threshold and a named owner
+- C. A bug; waiting for an error message
+- D. Hallucination; a guardrail
+
+**B**
+The world moved while the model stayed the same. Drift raises no error, so live data is compared to the training baseline.
+
+
+---
+
+
+### Q. 159. You discover employees using unapproved AI tools. What is the best first response?
+
+- A. Block every AI tool
+- B. Make AI training mandatory
+- C. Let each manager approve tools for their team
+- D. Publish a classification of tools (approved, blocked, under evaluation) with a route to request a tool.
+
+**D**
+
+
+---
+
+
+### Q. 160 Two users send the same prompt to a language model and get different answers. Why?
+
+- A. The model is broken
+- B. The model was retrained between the two requests
+- C. The model is non-deterministic: each next word is selected from a list of candidates with probabilities
+- D. One user has a larger context window
+
+**C**
+The generated text may differ for the same prompt.
+
+
+---
+
+
+### Q. 161. Summaries of support calls come back in a different shape every time. What should you try first?
+
+- A. Fine-tune the model
+- B. State the task and the output form, add context and a few examples in the prompt
+- C. Switch to the bigger model
+- D. Add a guardrail
+
+**B** 
+Prompt engineering changes nothing in the model, it is the cheapest lever, and examples fix voice and format
+
+
+---
+
+
+### Q. 162. A support assistant gives answers based on last year’s return policy. Which technique fixes it?
+
+- A. Fine-tuning the model on the new policy
+- B. RAG: retrieve the current policy documents at answer time
+- C. A larger context window
+- D. A guardrail
+
+**B**
+
+
+---
+
+
+### Q. 163. Which of these can a guardrail NOT do?
+
+- A. Block a topic
+- B. Mask sensitive data
+- C. Add facts the model is missing
+- D. Fiter harmful content
+
+**C**
+
+
+--- 
+
+
+### Q. 164. An assistant answers well in short chats but forgets the beginning of long conversations. What is the cause?
+
+- A. Missing knowledge, add RAG
+- B. A capacity problem, the context window is full, manage what fills it
+- C. Wrong behavoir, fine-tune
+- D. Drift; return
+
+**B**
+If the problem tracks with length, it is capacity: summarize the history or retrieve less.
+
+
+--- 
+
+
+### Q. 165. Users complain that answers are cut off mid-sentence. Which control is involved?
+
+- A. The training data
+- B. The inference parameters such as temperature
+- C. The output token limit
+- D. The guardrail
+
+**C**
 
